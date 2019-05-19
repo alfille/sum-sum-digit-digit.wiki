@@ -1,10 +1,10 @@
 What is the sum of the digit of the following problem
 
-`     9 +`
-    `99 +`
-   `999 +`
-  `9999 +`
-`99..99   <-- 321 9's`
+`     9 +
+    99 +
+   999 +
+  9999 +
+99..99   <-- 321 9's
 
 The answer is surprisingly easy to compute.
 
