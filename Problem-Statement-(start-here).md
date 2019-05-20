@@ -10,13 +10,14 @@
 So for example (let SOD be the *Sum of digits* function)  
 ```
 SOD(9) = 9  
-SOD(9+99=108)=9
-SOD(9+99+999=1107)=9  
+SOD(9+99=108) = 9
+SOD(9+99+999=1107) = 9  
 ```
-Now it's not quite  that easy, but the answer is surprisingly easy to compute.
+Now it's not quite that easy, but the answer is surprisingly easy to compute.
 
-But the more general problem:
-sum of digits in any base for any repeated digit is more interesting.
+Now the more general problem:
+
+**Find the sum of digits in any base for any repeated digit.**
 
 Note the initial problem problem was proposed (and solved) by Daniel Saddawi-Konefka and the extension was by Paul Alfille
 
