@@ -8,10 +8,11 @@ What is the sum of the digit of the following problem
 ```
 
 So for example (let SOD be the *Sum of digits* function)  
+```
 SOD(9) = 9  
 SOD(9+99=107)=9
 SOD(9+99+999=1006)=9  
-
+```
 Now it's not quite  that easy, but the answer is surprisingly easy to compute.
 
 But the more general problem:
