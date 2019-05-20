@@ -1,12 +1,18 @@
 What is the sum of the digit of the following problem
+``
+     9 +
+    99 +
+   999 +
+  9999 +
+99...9   <== 321 9's here
+```
 
-> `     9 +`  
->     `99 +`  
->    `999 +`  
->   `9999 +`  
-> `99..99   <-- 321 9's`  
+So for example (let SOD be the *Sum of digits* function)  
+SOD(9) = 9  
+SOD(9+99=107)=9
+SOD(9+99+999=1006)=9  
 
-The answer is surprisingly easy to compute.
+Now it's not quite  that easy, but the answer is surprisingly easy to compute.
 
 But the more general problem:
 sum of digits in any base for any repeated digit is more interesting.
