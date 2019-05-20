@@ -1,4 +1,4 @@
-What is the sum of the digit of the following problem
+**What is the sum of the digits in the following expression?**
 ```
      9 +
     99 +
